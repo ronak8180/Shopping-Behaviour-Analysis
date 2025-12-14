@@ -30,4 +30,3 @@ How do users behave across devices?
 
 How can we prepare data for recommendation systems?
 
-
